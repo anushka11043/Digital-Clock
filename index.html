@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="clock" aria-labelledby="clock-heading">
+    <header class="clock-header">
+      <div>
+        <h1 id="clock-heading">Digital Clock</h1>
+        <p id="date"></p>
+      </div>
+
+      <div class="format-switch" role="group" aria-label="Time format">
+        <button type="button" data-format="12" aria-pressed="true">
+          12H
+        </button>
+        <button type="button" data-format="24" aria-pressed="false">
+          24H
+        </button>
+      </div>
+    </header>
+
+    <div class="clock-display">
+      <time id="clock-time" class="clock-time" datetime="00:00:00">
+        <span id="hours-minutes" class="digits">--:--</span>
+        <span id="period" class="period"></span>
+      </time>
+
+      <div id="seconds-ring" class="seconds-ring">
+        <div class="seconds-center">
+          <span id="seconds" class="seconds-value">--</span>
+          <span class="seconds-label">Seconds</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="clock-footer">
+      <span id="greeting"></span>
+      <span class="local-time">
+        <span aria-hidden="true"></span>
+        Local time
+      </span>
+    </footer>
+
+    <noscript>Enable JavaScript to display the current time.</noscript>
+  </main>
+</body>
+</html>
